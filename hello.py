@@ -1,1 +1,2 @@
-def greeting(): print('Hello from the feature branch!') 
+print("hello git")
+print("learing git")
