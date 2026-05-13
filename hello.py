@@ -1,2 +1,1 @@
-print("hello git")
-print("learing git")
+def farewell(): print('Goodbye from the main branch!') 
